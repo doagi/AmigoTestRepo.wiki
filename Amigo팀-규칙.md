@@ -13,6 +13,8 @@
 3. 리뷰 정책
 - pull request시 2명의 approve가 있어야 merge 가능
 - reviewer는 팀원 전체로 설정
+- title prefix는 다음 중 하나로 설정
+  [Feature] [BugFix] [Refactoring] [Doc] [Etc]
 
 4. branch 운영
 - Master 와 개인별 개발 branch로 운영
